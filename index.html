@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>InfusionArte</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <img id="logo" src="./img/logo.png" alt="Logo InfusionArte">
+                </a>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="#contenedor-productos">Productos</a></li>
+                <li><a href="#nosotros">Quiénes Somos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="carrito.html">Carrito</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header> 
+
+    <main>
+        <div class="imagen-principal">
+            <img id="flyer" src="./img/flyer.jpg" alt="flyer" >
+        </div>
+        
+        <section id="contenedor-productos" class="grilla-productos">
+            <div class="categoria-menu">
+                <h2>Productos</h2>
+            <div class="grilla-categorias">
+                <a href="productos.html?cat=cafes" class="categoria-card">
+                    <img src="./img/boton_cat/cafe.jpg" alt="Café">
+                    <h3>Café</h3>
+                </a>
+                <a href="productos.html?cat=tes" class="categoria-card">
+                    <img src="./img/boton_cat/te.jpg" alt="Té">
+                    <h3>Té</h3>
+                </a>
+                <a href="productos.html?cat=yerba" class="categoria-card">
+                    <img src="./img/boton_cat/yerba.jpg" alt="Yerba">
+                    <h3>Yerba</h3>
+                </a>
+            </div>
+            </div> 
+        </section>
+
+        <section id="nosotros">
+        <div class="categoria-menu">
+            <h2>Quiénes Somos</h2>
+            <div class="info-empresa">
+                <p>En InfusionArte nos dedicamos a seleccionar las mejores hebras y granos para tus momentos de relax.</p>
+                <img src="./img/quienes_somos.png" alt="quienes somos" >
+            </div>
+            
+        </div>
+    </section>
+
+    <section id="contacto">
+        <div class="categoria-menu">
+            <h2>Contacto</h2>
+            <div class="grilla-contacto">
+                <aside id="imagen-contacto">
+                    <h3>Dejanos tu mensaje y<br>
+                        ayudanos a crecer.</h3>
+                    <img src="./img/contacto.jpg" alt="contacto" >
+                </aside>
+                <div class="formulario">
+                    <form action="">
+                    <div id="datos-cliente">
+                        <label>Nombre:</label>
+                        <input type="text" name="nombre_cliente"> 
+                        <label>Email:</label>
+                        <input type="email" name="email_cliente">
+                    </div>
+                        <label>Mensaje:</label>
+                        <textarea name="mensaje_cliente"></textarea>
+                    <button type="submit">Enviar Mensaje</button>
+                </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <script src="script.js"></script>
+    <hr>
+    <footer>
+        <p>&copy; 2023 InfusionArte. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
